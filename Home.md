@@ -13,7 +13,6 @@
 </body>
 </html>
 Welcome to the CardiacRecorder wiki!
-Here details about the Android application 'CardiacRecorder' can be found.
 
 Team Members
 Md. Maruf Miah Tanvir Hossain Tamim
@@ -21,10 +20,10 @@ Roll: 1907059 Roll: 1907060
 Github Profile: [Maruf](https://github.com/marufnahid) Github Profile: [Tamim](https://github.com/tamim115760)
 Important Links
 [UML Diagram](https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png)
-[JavaDoc](https://marufnahid.github.io/CardiaRecorder/)
+[JavaDoc](https://themesvro.com/com/example/cardiacrecorder/package-summary.html)
 [Mockup][![HimM2vn.png](https://iili.io/HimM2vn.png)](https://freeimage.host/)
 Final Project Video
 [Final 'CardiacRecorder' app demo](https://youtu.be/HbRboOfGBSE)
 Testing Video (UI, Intent)
 [UI Testing Video](https://youtu.be/now2cuWAtAU)
-[Unit](https://youtu.be/ufX6g1FCQmg)
+[Unit Test Video 1](https://youtu.be/y5W-S5i1D1c)
