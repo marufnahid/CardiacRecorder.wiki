@@ -24,7 +24,7 @@ Important Links
 [JavaDoc](https://marufnahid.github.io/CardiaRecorder/)
 [Mockup][![HimM2vn.png](https://iili.io/HimM2vn.png)](https://freeimage.host/)
 Final Project Video
-[Final 'CardiacRecorder' app demo](https://youtu.be/fOVthpWgMOY)
-Testing Video (UI, Intent, Continuous Integration Testing)
+[Final 'CardiacRecorder' app demo](https://youtu.be/HbRboOfGBSE)
+Testing Video (UI, Intent)
 [UI Testing Video](https://youtu.be/now2cuWAtAU)
-[Unit and Continuous Integration Testing Video](https://youtu.be/ufX6g1FCQmg)
+[Unit](https://youtu.be/ufX6g1FCQmg)
